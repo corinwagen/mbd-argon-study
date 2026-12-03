@@ -1,0 +1,34 @@
+{
+  "all": {
+    "frames": 3424,
+    "energy_rmse_epsilon_per_atom": 0.0030610996447161926
+  },
+  "b40": {
+    "frames": 480,
+    "energy_rmse_epsilon_per_atom": 0.0034540462054554345
+  },
+  "b85": {
+    "frames": 480,
+    "energy_rmse_epsilon_per_atom": 0.004394373162219924
+  },
+  "cold": {
+    "frames": 480,
+    "energy_rmse_epsilon_per_atom": 0.0019947910467724853
+  },
+  "gas": {
+    "frames": 480,
+    "energy_rmse_epsilon_per_atom": 0.004271293971307846
+  },
+  "melt_liquid": {
+    "frames": 512,
+    "energy_rmse_epsilon_per_atom": 0.0017531493674684791
+  },
+  "melt_solid": {
+    "frames": 512,
+    "energy_rmse_epsilon_per_atom": 0.0007924852525006575
+  },
+  "npt": {
+    "frames": 480,
+    "energy_rmse_epsilon_per_atom": 0.0030707106520895026
+  }
+}

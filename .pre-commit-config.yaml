@@ -1,0 +1,13 @@
+repos:
+  - repo: local
+    hooks:
+      - id: ruff
+        name: ruff
+        language: system
+        entry: uv run --locked ruff check
+        types: [python]
+      - id: ruff-format
+        name: ruff format
+        language: system
+        entry: uv run --locked ruff format --check
+        types: [python]

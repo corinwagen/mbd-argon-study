@@ -1,0 +1,33 @@
+[project]
+name = "mbd-argon-study"
+version = "0.1.0"
+description = "Many-body dispersion in model argon"
+authors = [{name = "Corin Wagen"}]
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12"
+dependencies = ["numpy>=2.0,<3", "scipy>=1.13,<2", "matplotlib>=3.9,<4"]
+
+[dependency-groups]
+dev = ["pytest>=8.4", "ruff>=0.14", "pre-commit>=4.3"]
+
+[build-system]
+requires = ["hatchling>=1.26,<2"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["mbd_argon_study"]
+
+[tool.hatch.build.targets.sdist]
+include = ["/mbd_argon_study", "/experiments", "/figures", "/tests", "/README.md", "/LICENSE", "/pyproject.toml", "/uv.lock"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "B"]
+ignore = ["B905"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
