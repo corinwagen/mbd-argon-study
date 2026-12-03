@@ -158,9 +158,10 @@ if __name__ == "__main__":
     cli.add_argument("--weights", type=Path, help="Train to or evaluate this .npz checkpoint")
     args = cli.parse_args()
     if args.action == "train":
-        output = args.weights or Path("refit.npz")
+        output = args.weights or Path("build/refit.npz")
         if output.resolve() == (HERE / "weights.npz").resolve():
             cli.error("The shipped weights are reserved for reproducibility. Choose a refit path.")
+        output.parent.mkdir(exist_ok=True, parents=True)
         fit(output)
     else:
         evaluate(args.weights or HERE / "weights.npz")

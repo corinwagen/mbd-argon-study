@@ -19,7 +19,7 @@ build-backend = "hatchling.build"
 packages = ["mbd_argon_study"]
 
 [tool.hatch.build.targets.sdist]
-include = ["/mbd_argon_study", "/experiments", "/figures", "/tests", "/README.md", "/LICENSE", "/pyproject.toml", "/uv.lock"]
+include = ["/mbd_argon_study", "/experiments", "/figures", "/tests", "/README.md", "/LICENSE", "/.python-version", "/pyproject.toml", "/uv.lock"]
 
 [tool.ruff]
 line-length = 100
